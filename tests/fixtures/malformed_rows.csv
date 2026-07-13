@@ -1,0 +1,4 @@
+﻿schema_version,playlist_id,playlist_name,playlist_position,item_type,item_status,is_local,track_name,artist_names,album_name
+1,p1,Broken,not-a-number,track,available,maybe,Song,{bad,Album
+2,p1,Broken,2,track,available,false,Other Song,"[""Artist""]",Other Album
+1,p1,Broken,3,track,available,false,Good Song,"[""Good Artist""]",Good Album

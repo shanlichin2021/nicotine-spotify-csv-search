@@ -1,0 +1,2 @@
+﻿schema_version,playlist_id,playlist_name,playlist_position,item_type,item_status,is_local,track_name,album_name
+1,p1,Broken,1,track,available,false,Song,Album

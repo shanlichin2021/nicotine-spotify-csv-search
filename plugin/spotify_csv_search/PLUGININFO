@@ -1,0 +1,6 @@
+Version = "1.0.0"
+Authors = ["Spotify CSV Search contributors"]
+Name = "Spotify CSV Search"
+Description = "Loads Spotify Playlist Exporter schema v1 CSV files and creates paced, cancellable track, album, and artist searches in Nicotine+."
+PluginId = "spotify_csv_search"
+

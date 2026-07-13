@@ -1,0 +1,16 @@
+[project]
+name = "nicotine-spotify-csv-search"
+version = "1.0.0"
+description = "Nicotine+ plugin for creating Soulseek searches from Spotify Playlist Exporter CSV files"
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "GPL-3.0-or-later" }
+authors = [{ name = "Spotify CSV Search contributors" }]
+dependencies = []
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+addopts = "-ra"
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+pythonpath = ["plugin"]

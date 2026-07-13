@@ -1,0 +1,5 @@
+﻿schema_version,playlist_id,playlist_name,playlist_position,item_type,item_status,is_local,track_name,artist_names,album_name
+1,p1,Café Focus,1,track,available,false,First Song,"[""Artist One"",""Guest Artist""]",First Album
+1,p1,Café Focus,2,track,local,true,Local Tune,"[""Local Artist""]",
+1,p1,Café Focus,3,episode,available,false,Episode Title,"[""Podcaster""]",
+1,p1,Café Focus,4,,unavailable,false,,[],
